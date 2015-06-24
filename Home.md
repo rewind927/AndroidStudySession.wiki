@@ -29,9 +29,9 @@ https://docs.google.com/spreadsheets/d/1G9dRTedkNuoaW34fEf_szSTRbsVUrSXr1z0qlfWg
 Date | Speaker | Topic | Slide |
 -----|---------|-------|--------|
 2015/5/15|Ryan|[CircularFloatingActionMenu](https://github.com/oguzbilgener/CircularFloatingActionMenu)|[CircularFloatingActionMenu](https://docs.google.com/presentation/d/1l9WslPOaDXufh9w5Sa1OY8ghXioEhtELTYoosKHsTXc/edit?usp=sharing)
-2015/5/22|Johnny|[Material Ripple Layout](https://github.com/balysv/material-ripple)|[MaterialRippleLayout](https://docs.google.com/presentation/d/1kEzZ6aU3xz3cymKeYtBXYDbuCx_MmXdOgThP6kWSTco/edit#slide=id.p)
-2015/5/29|Ethan|[ObservableScrollView](https://github.com/ksoichiro/Android-ObservableScrollView)|
-2015/6/5|Kami|[ElasticDownload](https://github.com/Tibolte/ElasticDownload)|[ElasticDownload](https://docs.google.com/presentation/d/1UnmET-rgy9pLdl-Ny7_6HNkivXz7XgzoaCztY025GzY/)
+2015/5/22|Johnny|[Material Ripple Layout](https://github.com/balysv/material-ripple)|[MaterialRippleLayout](https://docs.google.com/presentation/d/1kEzZ6aU3xz3cymKeYtBXYDbuCx_MmXdOgThP6kWSTco/edit?usp=sharing)
+2015/5/29|Ethan|[NumberProgressBar](https://github.com/daimajia/NumberProgressBar)|[NumberProgressBar](https://docs.google.com/presentation/d/1KTfT6TdepP0bRzNJZ1EHwytHfKshQHOiQQKfgV39JZM/edit?usp=sharing)
+2015/6/5|Kami|[ElasticDownload](https://github.com/Tibolte/ElasticDownload)|[ElasticDownload](https://docs.google.com/presentation/d/1UnmET-rgy9pLdl-Ny7_6HNkivXz7XgzoaCztY025GzY/edit?usp=sharing)
 2015/6/12|Ken|[FloatActionButton](https://github.com/makovkastar/FloatingActionButton)|
 2015/6/19	|Daniel	|[AndroidViewHover](	https://github.com/daimajia/AndroidViewHover)|
 2015/6/26	|Zoey	|[GoogleProgressBar](	https://github.com/jpardogo/GoogleProgressBar)|
