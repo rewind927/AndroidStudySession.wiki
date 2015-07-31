@@ -34,7 +34,7 @@ Date | Speaker | Topic | Slide |
 2015/6/5|Kami|[ElasticDownload](https://github.com/Tibolte/ElasticDownload)|[ElasticDownload](https://docs.google.com/presentation/d/1UnmET-rgy9pLdl-Ny7_6HNkivXz7XgzoaCztY025GzY/edit?usp=sharing)
 2015/6/12|Ken|[FloatActionButton](https://github.com/makovkastar/FloatingActionButton)|[FloatingActionButton](https://docs.google.com/presentation/d/1SCzTknaBmi1EC-lzSH8IqLko0KpwICkRGfUWj9VjIJc/edit?usp=sharing)
 2015/6/19	|Daniel	|[AndroidViewHover](	https://github.com/daimajia/AndroidViewHover)|
-2015/6/26	|Zoey	|[GoogleProgressBar](	https://github.com/jpardogo/GoogleProgressBar)|
+2015/6/26	|Zoey	|[GoogleProgressBar](	https://github.com/jpardogo/GoogleProgressBar)|[GoogleProgressBar](https://drive.google.com/a/kkbox.com/file/d/0BwCXq1hJTV8cUVNWc0tYa0ptelk/view?usp=sharing)
 2015/7/3	|Ascii	|[Pull-to-Refresh.Rentals-Android](	https://github.com/Yalantis/Pull-to-Refresh.Rentals-Android)|
 2015/7/10	|Karen	|[SwipeMenuListView](	https://github.com/baoyongzhang/SwipeMenuListView)|
 2015/7/17	|Wendy	|[AsymmetricGridView](	https://github.com/felipecsl/AsymmetricGridView)|
